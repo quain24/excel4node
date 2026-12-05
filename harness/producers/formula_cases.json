@@ -1,0 +1,202 @@
+{
+ "F1": {
+  "formula": "SUM(B1:B4)",
+  "expected": 18
+ },
+ "F2": {
+  "formula": "AVERAGE(C1:C4)",
+  "expected": 2.0625
+ },
+ "F3": {
+  "formula": "COUNT(B1:D4)",
+  "expected": 8
+ },
+ "F4": {
+  "formula": "COUNTA(A1:A4)",
+  "expected": 4
+ },
+ "F5": {
+  "formula": "COUNTIF(D1:D4,\"north\")",
+  "expected": 2
+ },
+ "F6": {
+  "formula": "SUMIF(D1:D4,\"north\",B1:B4)",
+  "expected": 5
+ },
+ "F7": {
+  "formula": "SUMIFS(B1:B4,D1:D4,\"north\",C1:C4,\">2\")",
+  "expected": 2
+ },
+ "F8": {
+  "formula": "AVERAGEIF(D1:D4,\"north\",C1:C4)",
+  "expected": 2.875
+ },
+ "F9": {
+  "formula": "MIN(C1:C4)",
+  "expected": 0.5
+ },
+ "F10": {
+  "formula": "MAX(B1:B4)",
+  "expected": 8
+ },
+ "F11": {
+  "formula": "IF(F1>10,\"high\",\"low\")",
+  "expected": "high"
+ },
+ "F12": {
+  "formula": "IFERROR(1/0,\"div0\")",
+  "expected": "div0"
+ },
+ "F13": {
+  "formula": "AND(B1>1,C1<2)",
+  "expected": true
+ },
+ "F14": {
+  "formula": "OR(B1>100,C1>100)",
+  "expected": false
+ },
+ "F15": {
+  "formula": "NOT(B1=3)",
+  "expected": false
+ },
+ "F16": {
+  "formula": "VLOOKUP(\"plum\",A1:D4,3,FALSE)",
+  "expected": 4.25
+ },
+ "F17": {
+  "formula": "HLOOKUP(5,B2:C3,2,FALSE)",
+  "expected": 2
+ },
+ "F18": {
+  "formula": "INDEX(B1:B4,MATCH(\"fig\",A1:A4,0))",
+  "expected": 8
+ },
+ "F19": {
+  "formula": "ROUND(F2,2)",
+  "expected": 2.06
+ },
+ "F20": {
+  "formula": "ROUNDUP(C3,0)",
+  "expected": 5
+ },
+ "F21": {
+  "formula": "ROUNDDOWN(C3,0)",
+  "expected": 4
+ },
+ "F22": {
+  "formula": "ABS(-B1)",
+  "expected": 3
+ },
+ "F23": {
+  "formula": "MOD(B4,3)",
+  "expected": 2
+ },
+ "F24": {
+  "formula": "POWER(B2,2)",
+  "expected": 25
+ },
+ "F25": {
+  "formula": "SQRT(B4*2)",
+  "expected": 4
+ },
+ "F26": {
+  "formula": "SUMPRODUCT(B1:B4,C1:C4)",
+  "expected": 27
+ },
+ "F27": {
+  "formula": "LEN(A1)",
+  "expected": 5
+ },
+ "F28": {
+  "formula": "LEFT(A2,2)",
+  "expected": "pe"
+ },
+ "F29": {
+  "formula": "RIGHT(A3,2)",
+  "expected": "um"
+ },
+ "F30": {
+  "formula": "MID(A1,2,3)",
+  "expected": "ppl"
+ },
+ "F31": {
+  "formula": "UPPER(A4)",
+  "expected": "FIG"
+ },
+ "F32": {
+  "formula": "LOWER(\"ABC\")",
+  "expected": "abc"
+ },
+ "F33": {
+  "formula": "TRIM(A7)",
+  "expected": "Mixed Case"
+ },
+ "F34": {
+  "formula": "CONCATENATE(A1,\" & \",A2)",
+  "expected": "apple & pear"
+ },
+ "F35": {
+  "formula": "TEXT(C3,\"0.00\")",
+  "expected": "4.25"
+ },
+ "F36": {
+  "formula": "DATE(2024,2,29)",
+  "expected": 45351
+ },
+ "F37": {
+  "formula": "YEAR(A6)",
+  "expected": 2024
+ },
+ "F38": {
+  "formula": "MONTH(A6)",
+  "expected": 2
+ },
+ "F39": {
+  "formula": "DAY(A6)",
+  "expected": 29
+ },
+ "F40": {
+  "formula": "A1&\"!\"",
+  "expected": "apple!"
+ },
+ "F41": {
+  "formula": "TODAY()-TODAY()",
+  "expected": 0
+ },
+ "F42": {
+  "formula": "ISNUMBER(B1)",
+  "expected": true
+ },
+ "F43": {
+  "formula": "COUNTBLANK(E1:E4)",
+  "expected": 4
+ },
+ "F44": {
+  "formula": "SUM(B1:B4)/COUNT(B1:B4)",
+  "expected": 4.5
+ },
+ "F45": {
+  "formula": "'Other Sheet'!A1",
+  "expected": 118
+ },
+ "F46": {
+  "formula": "NETWORKDAYS(DATE(2024,1,1),DATE(2024,1,31))",
+  "expected": 23
+ },
+ "F47": {
+  "formula": "PMT(0.05/12,12,-1000)",
+  "expected": 85.6074817885
+ },
+ "F48": {
+  "formula": "CHOOSE(2,\"a\",\"b\",\"c\")",
+  "expected": "b"
+ },
+ "F49": {
+  "formula": "SUBSTITUTE(A1,\"p\",\"P\")",
+  "expected": "aPPle"
+ },
+ "F50": {
+  "formula": "EXACT(A1,\"apple\")",
+  "expected": true
+ }
+}

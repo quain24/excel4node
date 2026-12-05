@@ -1,0 +1,342 @@
+
+> excel4node@1.8.2 cover
+> NODE_ENV=test nyc tape -r @babel/register ./tests/*.test.js
+
+TAP version 13
+# Cell coverage
+ok 1 Correctly generated cellAccessor object
+# Cell returns correct number of cell references
+ok 2 cellAccessor returns correct number of cellRefs
+# Add String to cell
+ok 3 cellType set to sharedString
+ok 4 cell Value is a number
+ok 5 Cell sharedString value is correct
+# Replace null or undefined value with empty string
+Value sent to String function of cells ["A1"] was not a string, it has type of object
+ok 6 cellType set to sharedString
+ok 7 cell Value is a number
+ok 8 Cell is empty string
+# Add Number to cell
+ok 9 cellType set to number
+ok 10 cell Value is a number
+ok 11 Cell value value is correct
+# Add Boolean to cell
+ok 12 cellType set to boolean
+ok 13 cell Value is a string
+ok 14 Cell value value is correct
+# Add Formula to cell
+ok 15 cellType is not set
+ok 16 cellValue is not set
+ok 17 cell Formula is a string
+ok 18 Cell value value is correct
+# Add Comment to cell
+ok 19 should be truthy
+ok 20 Verify comment text is correct
+# CfRule init
+ok 21 init with valid and support type
+ok 22 init of CfRule with invalid type should throw an error
+ok 23 init of CfRule with an unsupported type should throw an error
+ok 24 init of CfRule with missing properties should throw an error
+# Column Tests
+ok 25 Successfully accessed a column object
+ok 26 Column was successfully added to worksheet object
+ok 27 Column width successfully changed to integer
+ok 28 Column width successfully changed to float
+ok 29 Worksheet set to freeze pane at column 2
+ok 30 Worksheet set to freeze pane at column 2 and scrollTo column 4
+ok 31 topLeftCell updated when row was also frozen
+# DataValidation Tests
+ok 32 Data Validations Created
+ok 33 formula's of first validation correctly set
+ok 34 formula's of 2nd validation correctly set
+ok 35 formula's of 3rd validation correctly set
+ok 36 formula's of 4th validation correctly set
+ok 37 init of DataValidation with missing properties should throw an error
+ok 38 showDropDown correclty not set when showDropDown is set to true
+ok 39 showDropDown correclty not set when showDropDown is not specified
+ok 40 showDropDown correclty set to 1 when showDropDown is set to false
+# Create Hyperlink
+ok 41 Link location set correctly
+ok 42 Link display set correctly
+ok 43 Link tooltip set correctly
+ok 44 ID correctly set
+ok 45 Link Ref ID set correctly
+# Test adding images
+ok 46 3 new picture successfully created
+ok 47 Adding twoCellAnchor picture without specifying to position should throw error
+# Test library functions
+ok 48 Returned correct row from ref lookup
+ok 49 Returned correct row from ref lookup
+ok 50 Returned correct row from ref lookup
+ok 51 Returned correct row from ref lookup
+ok 52 Returned correct column from ref lookup
+ok 53 Returned correct column from ref lookup
+ok 54 Returned correct column from ref lookup
+ok 55 Returned correct column from ref lookup
+ok 56 Returned correct column alpha
+ok 57 Returned correct column alpha
+ok 58 Returned correct column alpha
+ok 59 Returned correct column alpha
+ok 60 Returned correct excel cell reference
+ok 61 Returned correct excel cell reference
+ok 62 Returned correct excel cell reference
+ok 63 Returned correct excel cell reference
+ok 64 Correctly translated date 1910-02-03T10:05:54Z
+ok 65 Correctly translated date 1900-01-01T12:00:00Z
+ok 66 Correctly translated date 9999-12-31T23:59:59Z
+ok 67 Correctly translated date 2020-03-01T15:38:00Z
+ok 68 Correctly translated date 2020-03-06T15:38:00Z
+ok 69 Correctly translated 1900-01-01
+ok 70 Correctly translated 1910-02-03
+ok 71 Correctly translated 2006-02-01
+ok 72 Correctly translated 9999-12-31
+ok 73 Correctly translated 2017-06-01
+ok 74 Correctly translated date 2017-06-01T23:59:59Z
+# Row Tests
+ok 75 Successfully accessed a row object
+ok 76 Row was successfully added to worksheet object
+ok 77 Row height successfully changed
+ok 78 Filters added to row 2
+ok 79 Manual filters set to end at row 20
+ok 80 Manual filters set to end at column 5
+ok 81 Manual filters set to start at column 2
+ok 82 Worksheet set to freeze pane at row 2
+ok 83 Worksheet set to freeze pane at row 2 and scrollTo row 4
+ok 84 topLeftCell updated when column was also frozen
+# Create New Style
+ok 85 Correctly generated Style object
+(node:1826) [DEP0176] DeprecationWarning: fs.R_OK is deprecated, use fs.constants.R_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+# Set Style Properties
+ok 86 Style object successfully created
+ok 87 alignment.horizontal correctly set
+ok 88 alignment.indent correctly set
+ok 89 alignment.justifyLastLine correctly set
+ok 90 alignment.readingOrder correctly set
+ok 91 alignment.relativeIndent correctly set
+ok 92 alignment.shrinkToFit correctly set
+ok 93 alignment.textRotation correctly set
+ok 94 alignment.vertical correctly set
+ok 95 alignment.wrapText correctly set
+ok 96 font.bold correctly set
+ok 97 font.color correctly set
+ok 98 font.condense correctly set
+ok 99 font.extend correctly set
+ok 100 font.family correctly set
+ok 101 font.italics correctly set
+ok 102 font.name correctly set
+ok 103 font.outline correctly set
+ok 104 font.scheme correctly set
+ok 105 font.shadow correctly set
+ok 106 font.strike correctly set
+ok 107 font.size correctly set
+ok 108 font.underline correctly set
+ok 109 font.vertAlign correctly set
+ok 110 border.left.style correctly set
+ok 111 border.left.color correctly set
+ok 112 border.right.style correctly set
+ok 113 border.right.color correctly set
+ok 114 border.top.style correctly set
+ok 115 border.top.color correctly set
+ok 116 border.bottom.style correctly set
+ok 117 border.bottom.color correctly set
+ok 118 border.diagonal.style correctly set
+ok 119 border.diagonal.color correctly set
+ok 120 border.diagonalDown correctly set
+ok 121 border.diagonalUp correctly not set
+ok 122 border.outline correctly set
+ok 123 fill.type correctly set
+ok 124 fill.patternType correctly set
+ok 125 fill.fgColor correctly set
+ok 126 fill.bgColor correctly not set
+ok 127 Alignment XML generated successfully
+ok 128 font xml created successfully
+ok 129 Fill xml created successfully
+ok 130 Border xml created successfully
+# Update style on Cell
+ok 131 Cell correctly set to style font.
+ok 132 Cell correctly set to style font underline.
+ok 133 Cell font name correctly updated to new font name
+ok 134 Cell font size correctly did not change
+ok 135 Cell font underline correctly unset
+# Validate borders on cellBlocks
+ok 136 Left side of top left cell should have a border if outline is set to false
+ok 137 Right side of top left cell should have a border if outline is set to false
+ok 138 Top side of top left cell should have a border if outline is set to false
+ok 139 Bottom side of top left cell should have a border if outline is set to false
+ok 140 Left side of top left cell should have a border if outline is set to true
+ok 141 Top side of top left cell should have a border if outline is set to true
+ok 142 Right side of top left cell should NOT have a border if outline is set to true
+ok 143 Bottom side of top left cell should NOT have a border if outline is set to true
+# Use Workbook default fonts
+ok 144 Font of cell with no custom style uses font name set as workbook default
+ok 145 Font of cell with no custom style uses font size set as workbook default
+ok 146 Font of cell with custom style specifying only font size uses font name set as workbook default
+ok 147 Font of cell with custom style specifying only font size uses style font size rather than value set as workbook default
+# Reuse existing styles
+ok 148 Same font return same Style instance
+ok 149 Same font only added one style to workbook
+ok 150 Different fonts return different Style instance
+ok 151 Different fonts added two styles to workbook
+ok 152 Same border return same Style instance
+ok 153 Same border only added one style to workbook
+ok 154 Different borders return different Style instance
+ok 155 Different borders added two styles to workbook
+ok 156 Same fill return same Style instance
+ok 157 Same fill only added one style to workbook
+ok 158 Different fills return different Style instance
+ok 159 Different fills added two styles to workbook
+ok 160 Same font and border return same Style instance
+ok 161 Same font and border only added one style to workbook
+ok 162 Same font different borders return different Style instance
+ok 163 Same font different borders added two styles to workbook
+ok 164 Different font same borders return different Style instance
+ok 165 Different font same borders added two styles to workbook
+ok 166 Same font different fills return different Style instance
+ok 167 Same font different fills added two styles to workbook
+ok 168 Same font, border and fill return same Style instance
+ok 169 Same font, border and fill only added one style to workbook
+# Escape Unicode Cell Values
+ok 170 Unicode "Hi <>" correctly escaped in cell
+ok 171 Unicode "😂" correctly escaped in cell
+ok 172 Unicode "hello! 😂" correctly escaped in cell
+ok 173 Unicode "☕️" correctly escaped in cell
+ok 174 Unicode "😂☕️" correctly escaped in cell
+ok 175 Unicode "Good 🤞🏼 Luck" correctly escaped in cell
+ok 176 Unicode "Fist 🤜🏻🤛🏿 bump" correctly escaped in cell
+ok 177 Unicode "㭩" correctly escaped in cell
+ok 178 Unicode "I am the Α and the Ω" correctly escaped in cell
+ok 179 Unicode "𐤶" correctly escaped in cell
+ok 180 Unicode "𠁆" correctly escaped in cell
+ok 181 Unicode " " correctly escaped in cell
+# Change default workbook options
+ok 182 Default Font successfully created
+ok 183 Updated Default Font successfully created
+ok 184 Default font color correctly set
+ok 185 Default font name correctly set
+ok 186 Default font size correctly set
+ok 187 Default font family correctly set
+ok 188 Default font color correctly updated
+ok 189 Default font name correctly updated
+ok 190 Default font size correctly updated
+ok 191 Default font family correctly updated
+# Generate multiple sheets
+ok 192 Correctly generated multiple sheets
+ok 193 2nd Tab set to be default tab selected
+# Set Worksheet options
+ok 194 Hidden state properly set
+ok 195 Bottom margin properly set
+ok 196 Footer margin properly set
+ok 197 Header margin properly set
+ok 198 Left margin properly set
+ok 199 Right margin properly set
+ok 200 Top margin properly set
+ok 201 Horizontal print center option set
+ok 202 Vertical print center option correctly not set.
+ok 203 print gridlines print option correctly not set.
+ok 204 print gridlines print option correctly not set.
+ok 205 printHeadings print option set
+ok 206 headerFooter alignWithMargins set correctly
+ok 207 headerFooter differentFirst set correctly
+ok 208 headerFooter differentOddEven set correctly
+ok 209 headerFooter scaleWithDoc set correctly
+ok 210 Even footer string set correctly
+ok 211 Even header string set correctly
+ok 212 First footer string set correctly
+ok 213 First header string set correctly
+ok 214 Odd footer string set correctly
+ok 215 Odd header string set correctly
+ok 216 pageSetup paperSize was set correctly.
+ok 217 pageSetup paperHeight was set correctly.
+ok 218 pageSetup paperWidth was set correctly.
+ok 219 pageSetup scale was set correctly.
+ok 220 pageSetup firstPageNumber was set correctly.
+ok 221 pageSetup fitToWidth was set correctly.
+ok 222 pageSetup fitToHeight was set correctly.
+ok 223 pageSetup pageOrder was set correctly.
+ok 224 pageSetup orientation was set correctly.
+ok 225 pageSetup usePrinterDefaults was set correctly.
+ok 226 pageSetup blackAndWhite was set correctly.
+ok 227 pageSetup draft was set correctly.
+ok 228 pageSetup cellComments was set correctly.
+ok 229 pageSetup useFirstPageNumber was set correctly.
+ok 230 pageSetup errors was set correctly.
+ok 231 pageSetup horizontalDpi was set correctly.
+ok 232 pageSetup verticalDpi was set correctly.
+ok 233 pageSetup copies was set correctly.
+ok 234 sheetView workbookViewId was set correctly
+ok 235 sheetView rightToLeft was set correctly
+ok 236 sheetView showGridLines was set correctly
+ok 237 sheetView zoomScale was set correctly
+ok 238 sheetView zoomScaleNormal was set correctly
+ok 239 sheetView zoomScalePageLayoutView was set correctly
+ok 240 sheetView xSplit set correctly
+ok 241 sheetView ySplit set correctly
+ok 242 sheetView topLeftCell set correctly
+ok 243 sheetView activePane set correctly
+ok 244 sheetView state set correctly
+ok 245 sheetFormat baseColWidth was correctly set
+ok 246 sheetFormat defaultColWidth was correctly set
+ok 247 sheetFormat defaultRowHeight was correctly set
+ok 248 sheetFormat thickBottom was correctly set
+ok 249 sheetFormat thickTop was correctly set
+ok 250 sheetFormat customHeight was correctly set
+ok 251 sheetProtection autoFilter was correctly set
+ok 252 sheetProtection deleteColumns was correctly set
+ok 253 sheetProtection deleteRows was correctly set
+ok 254 sheetProtection formatCells was correctly set
+ok 255 sheetProtection formatColumns was correctly set
+ok 256 sheetProtection formatRows was correctly set
+ok 257 sheetProtection insertColumns was correctly set
+ok 258 sheetProtection insertHyperlinks was correctly set
+ok 259 sheetProtection insertRows was correctly set
+ok 260 sheetProtection objects was correctly set
+ok 261 sheetProtection password was correctly set
+ok 262 sheetProtection pivotTables was correctly set
+ok 263 sheetProtection scenarios was correctly set
+ok 264 sheetProtection selectLockedCells was correctly set
+ok 265 sheetProtection selectUnlockedCells was correctly set
+ok 266 sheetProtection sheet was correctly set
+ok 267 sheetProtection sort was correctly set
+ok 268 outline property applyStyles set correctly
+ok 269 outline property summaryBelow set correctly
+ok 270 outline property summaryRight set correctly
+# Verify Invalid Worksheet options fail type validation
+ok 271 setting invalid pageSetup.cellComments property should throw an error
+ok 272 setting invalid pageSetup.errors property should throw an error
+ok 273 setting invalid pageSetup.orientation property should throw an error
+ok 274 setting invalid pageSetup.pageOrder property should throw an error
+ok 275 setting invalid pageSetup.paperHeight property should throw an error
+ok 276 setting invalid pageSetup.paperSize property should throw an error
+ok 277 setting invalid pageSetup.paperWidth property should throw an error
+ok 278 setting invalid sheetView.pane.activePane property should throw an error
+ok 279 setting invalid sheetView.pane.state property should throw an error
+ok 280 setting invalid hidden property should throw an error
+# Check worksheet defaultRowHeight behavior
+ok 281 Required attribute sheetFormatPr.defalutRowHeight successfully updated with custom row height
+ok 282 Optional sheetFormatPr.customHeight successfully set to be true
+ok 283 customHeight attribute on row successfully set to 1 since sheet default row height specified
+ok 284 Required attribute sheetFormatPr.defalutRowHeight successfully set with default value
+ok 285 Optional sheetFormatPr.customHeight not set when sheetFormat.defaultRowHeight not specified
+ok 286 customHeight attribute on row successfully not set since sheet default row height not specified
+# Check worksheet addPageBreak behavior
+ok 287 has 2 rowBreak2
+ok 288 has 2 manualBreakCount
+ok 289 first break is at correct position
+ok 290 second break is at correct position
+ok 291 has 1 column break
+ok 292 first column break in correct position
+
+1..292
+# tests 292
+# pass  292
+
+# ok
+
+
+=============================== Coverage summary ===============================
+Statements   : 65.8% ( 1699/2582 )
+Branches     : 50.1% ( 739/1475 )
+Functions    : 61.93% ( 262/423 )
+Lines        : 65.88% ( 1692/2568 )
+================================================================================

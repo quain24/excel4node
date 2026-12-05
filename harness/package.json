@@ -1,0 +1,9 @@
+{
+  "name": "xlsx-harness",
+  "private": true,
+  "description": "External test harness for excel4node output (node side: OOXML SDK validator binary + workbook producers).",
+  "license": "MIT",
+  "devDependencies": {
+    "@xarsh/ooxml-validator": "0.4.0"
+  }
+}

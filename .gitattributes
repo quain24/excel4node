@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+harness/golden/*.txt text eol=lf
+*.xlsx binary
+*.png binary
+*.jpg binary

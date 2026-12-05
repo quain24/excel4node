@@ -1,0 +1,56 @@
+{
+  "name": "excel4node",
+  "version": "2.0.0",
+  "description": "Library to create Formatted Excel Files.",
+  "engines": {
+    "node": ">=24"
+  },
+  "keywords": [
+    "excel",
+    "spreadsheet",
+    "xlsx",
+    "formatted",
+    "styled",
+    "report",
+    "workbook",
+    "ooxml"
+  ],
+  "main": "./source/index.js",
+  "files": [
+    "source"
+  ],
+  "author": {
+    "name": "Nater",
+    "email": "nater@iamnater.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quain24/excel4node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quain24/excel4node/issues"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "cover": "c8 node --test \"tests/*.test.js\"",
+    "lint": "eslint .",
+    "docs:compatibility": "node scripts/update-compatibility-table.js",
+    "document": "jsdoc ./source -r -d docs",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "dependencies": {
+    "deepmerge": "^4.3.1",
+    "image-size": "^2.1.0",
+    "jszip": "^3.10.2",
+    "xmlbuilder": "^15.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@xmldom/xmldom": "^0.9.12",
+    "c8": "^12.0.0",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "jsdoc": "^4.0.5"
+  }
+}

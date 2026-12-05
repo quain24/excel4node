@@ -1,0 +1,150 @@
+===== [Content_Types].xml
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default ContentType="application/xml" Extension="xml"/>
+  <Default ContentType="application/vnd.openxmlformats-package.relationships+xml" Extension="rels"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml" PartName="/xl/workbook.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml" PartName="/xl/worksheets/sheet1.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml" PartName="/xl/styles.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml" PartName="/xl/sharedStrings.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-package.core-properties+xml" PartName="/docProps/core.xml"/>
+</Types>
+===== _rels/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== _rels/.rels
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Target="xl/workbook.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument"/>
+  <Relationship Id="rId2" Target="docProps/core.xml" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties"/>
+</Relationships>
+===== docProps/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== docProps/core.xml
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
+  <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Microsoft Office User</dc:creator>
+  <cp:lastModifiedBy>Microsoft Office User</cp:lastModifiedBy>
+  <dcterms:created xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="dcterms:W3CDTF">TIMESTAMP</dcterms:created>
+  <dcterms:modified xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="dcterms:W3CDTF">TIMESTAMP</dcterms:modified>
+</cp:coreProperties>
+===== xl/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/_rels/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/_rels/workbook.xml.rels
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId2" Target="sharedStrings.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings"/>
+  <Relationship Id="rId3" Target="styles.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles"/>
+  <Relationship Id="rId1" Target="worksheets/sheet1.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet"/>
+</Relationships>
+===== xl/sharedStrings.xml
+<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" count="0" uniqueCount="0"/>
+===== xl/styles.xml
+<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x14ac">
+  <fonts count="1">
+    <font>
+      <sz val="12"/>
+      <color rgb="FF000000"/>
+      <name val="Calibri"/>
+      <family val="1"/>
+    </font>
+  </fonts>
+  <fills count="2">
+    <fill>
+      <patternFill patternType="none"/>
+    </fill>
+    <fill>
+      <patternFill patternType="gray125"/>
+    </fill>
+  </fills>
+  <borders count="1">
+    <border>
+      <left/>
+      <right/>
+      <top/>
+      <bottom/>
+      <diagonal/>
+    </border>
+  </borders>
+  <cellStyleXfs count="1">
+    <xf applyAlignment="false" applyBorder="false" applyFont="true" applyProtection="false" borderId="0" fillId="0" fontId="0" numFmtId="0"/>
+  </cellStyleXfs>
+  <cellXfs count="1">
+    <xf applyFont="1" fontId="0"/>
+  </cellXfs>
+  <cellStyles count="1">
+    <cellStyle builtinId="0" name="Normal" xfId="0"/>
+  </cellStyles>
+</styleSheet>
+===== xl/workbook.xml
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x15">
+  <bookViews>
+    <workbookView/>
+  </bookViews>
+  <sheets>
+    <sheet xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" name="S" sheetId="1" r:id="rId1"/>
+  </sheets>
+</workbook>
+===== xl/worksheets/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/worksheets/sheet1.xml
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x14ac">
+  <dimension ref="A1:A4"/>
+  <sheetViews>
+    <sheetView rightToLeft="0" showGridLines="1" workbookViewId="0" zoomScale="100" zoomScaleNormal="100" zoomScalePageLayoutView="100"/>
+  </sheetViews>
+  <sheetFormatPr baseColWidth="10" defaultRowHeight="16"/>
+  <sheetData>
+    <row r="1" spans="1:1">
+      <c r="A1" s="0" t="n">
+        <v>3</v>
+      </c>
+    </row>
+    <row r="2" spans="1:1">
+      <c r="A2" s="0" t="n">
+        <v>-1</v>
+      </c>
+    </row>
+    <row r="3" spans="1:1">
+      <c r="A3" s="0" t="n">
+        <v>2</v>
+      </c>
+    </row>
+    <row r="4" spans="1:1">
+      <c r="A4" s="0" t="n">
+        <v>5</v>
+      </c>
+    </row>
+  </sheetData>
+  <conditionalFormatting sqref="A1:A4">
+    <cfRule priority="1" type="dataBar">
+      <dataBar>
+        <cfvo type="min" val="0"/>
+        <cfvo type="max" val="0"/>
+        <color rgb="FF63C384"/>
+      </dataBar>
+      <extLst>
+        <ext uri="{B025F937-C7B1-47D3-B67F-A62EFF666E3E}">
+          <x14:id xmlns:x14="http://schemas.microsoft.com/office/spreadsheetml/2009/9/main">{ID}</x14:id>
+        </ext>
+      </extLst>
+    </cfRule>
+  </conditionalFormatting>
+  <pageMargins bottom="0.75" footer="0.3" header="0.3" left="0.7" right="0.7" top="0.75"/>
+  <extLst>
+    <ext uri="{78C0D931-6437-407d-A8EE-F0AAD7539E65}">
+      <x14:conditionalFormattings xmlns:x14="http://schemas.microsoft.com/office/spreadsheetml/2009/9/main">
+        <x14:conditionalFormatting>
+          <x14:cfRule id="{ID}" type="dataBar">
+            <x14:dataBar border="1" gradient="0" maxLength="100" minLength="0" negativeBarBorderColorSameAsPositive="0">
+              <x14:cfvo type="autoMin"/>
+              <x14:cfvo type="autoMax"/>
+              <x14:borderColor rgb="FF000000"/>
+              <x14:negativeFillColor rgb="FFFF0000"/>
+              <x14:negativeBorderColor rgb="FFFF0000"/>
+              <x14:axisColor rgb="FF0000FF"/>
+            </x14:dataBar>
+          </x14:cfRule>
+          <xm:sqref xmlns:xm="http://schemas.microsoft.com/office/excel/2006/main">A1:A4</xm:sqref>
+        </x14:conditionalFormatting>
+      </x14:conditionalFormattings>
+    </ext>
+  </extLst>
+</worksheet>

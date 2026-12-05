@@ -1,0 +1,452 @@
+===== [Content_Types].xml
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default ContentType="application/xml" Extension="xml"/>
+  <Default ContentType="application/vnd.openxmlformats-package.relationships+xml" Extension="rels"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml" PartName="/xl/workbook.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml" PartName="/xl/worksheets/sheet1.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml" PartName="/xl/worksheets/sheet2.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml" PartName="/xl/styles.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml" PartName="/xl/sharedStrings.xml"/>
+  <Override ContentType="application/vnd.openxmlformats-package.core-properties+xml" PartName="/docProps/core.xml"/>
+</Types>
+===== _rels/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== _rels/.rels
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Target="xl/workbook.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument"/>
+  <Relationship Id="rId2" Target="docProps/core.xml" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties"/>
+</Relationships>
+===== docProps/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== docProps/core.xml
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
+  <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Microsoft Office User</dc:creator>
+  <cp:lastModifiedBy>Microsoft Office User</cp:lastModifiedBy>
+  <dcterms:created xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="dcterms:W3CDTF">TIMESTAMP</dcterms:created>
+  <dcterms:modified xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="dcterms:W3CDTF">TIMESTAMP</dcterms:modified>
+</cp:coreProperties>
+===== xl/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/_rels/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/_rels/workbook.xml.rels
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId3" Target="sharedStrings.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings"/>
+  <Relationship Id="rId4" Target="styles.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles"/>
+  <Relationship Id="rId1" Target="worksheets/sheet1.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet"/>
+  <Relationship Id="rId2" Target="worksheets/sheet2.xml" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet"/>
+</Relationships>
+===== xl/sharedStrings.xml
+<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" count="8" uniqueCount="8">
+  <si>
+    <t>apple</t>
+  </si>
+  <si>
+    <t>north</t>
+  </si>
+  <si>
+    <t>pear</t>
+  </si>
+  <si>
+    <t>south</t>
+  </si>
+  <si>
+    <t>plum</t>
+  </si>
+  <si>
+    <t>fig</t>
+  </si>
+  <si>
+    <t>east</t>
+  </si>
+  <si>
+    <t>  Mixed Case  </t>
+  </si>
+</sst>
+===== xl/styles.xml
+<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x14ac">
+  <numFmts count="1">
+    <numFmt formatCode="[$-409]m/d/yy" numFmtId="164"/>
+  </numFmts>
+  <fonts count="1">
+    <font>
+      <sz val="12"/>
+      <color rgb="FF000000"/>
+      <name val="Calibri"/>
+      <family val="1"/>
+    </font>
+  </fonts>
+  <fills count="2">
+    <fill>
+      <patternFill patternType="none"/>
+    </fill>
+    <fill>
+      <patternFill patternType="gray125"/>
+    </fill>
+  </fills>
+  <borders count="1">
+    <border>
+      <left/>
+      <right/>
+      <top/>
+      <bottom/>
+      <diagonal/>
+    </border>
+  </borders>
+  <cellStyleXfs count="1">
+    <xf applyAlignment="false" applyBorder="false" applyFont="true" applyProtection="false" borderId="0" fillId="0" fontId="0" numFmtId="0"/>
+  </cellStyleXfs>
+  <cellXfs count="2">
+    <xf applyFont="1" fontId="0"/>
+    <xf applyFont="1" applyNumberFormat="1" fontId="0" numFmtId="164"/>
+  </cellXfs>
+  <cellStyles count="1">
+    <cellStyle builtinId="0" name="Normal" xfId="0"/>
+  </cellStyles>
+</styleSheet>
+===== xl/workbook.xml
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x15">
+  <bookViews>
+    <workbookView/>
+  </bookViews>
+  <sheets>
+    <sheet xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" name="Data" sheetId="1" r:id="rId1"/>
+    <sheet xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" name="Other Sheet" sheetId="2" r:id="rId2"/>
+  </sheets>
+</workbook>
+===== xl/worksheets/
+sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 (0 bytes)
+===== xl/worksheets/sheet1.xml
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x14ac">
+  <dimension ref="A1:F50"/>
+  <sheetViews>
+    <sheetView rightToLeft="0" showGridLines="1" workbookViewId="0" zoomScale="100" zoomScaleNormal="100" zoomScalePageLayoutView="100"/>
+  </sheetViews>
+  <sheetFormatPr baseColWidth="10" defaultRowHeight="16"/>
+  <sheetData>
+    <row r="1" spans="1:6">
+      <c r="A1" s="0" t="s">
+        <v>0</v>
+      </c>
+      <c r="B1" s="0" t="n">
+        <v>3</v>
+      </c>
+      <c r="C1" s="0" t="n">
+        <v>1.5</v>
+      </c>
+      <c r="D1" s="0" t="s">
+        <v>1</v>
+      </c>
+      <c r="F1" s="0">
+        <f>SUM(B1:B4)</f>
+      </c>
+    </row>
+    <row r="2" spans="1:6">
+      <c r="A2" s="0" t="s">
+        <v>2</v>
+      </c>
+      <c r="B2" s="0" t="n">
+        <v>5</v>
+      </c>
+      <c r="C2" s="0" t="n">
+        <v>2</v>
+      </c>
+      <c r="D2" s="0" t="s">
+        <v>3</v>
+      </c>
+      <c r="F2" s="0">
+        <f>AVERAGE(C1:C4)</f>
+      </c>
+    </row>
+    <row r="3" spans="1:6">
+      <c r="A3" s="0" t="s">
+        <v>4</v>
+      </c>
+      <c r="B3" s="0" t="n">
+        <v>2</v>
+      </c>
+      <c r="C3" s="0" t="n">
+        <v>4.25</v>
+      </c>
+      <c r="D3" s="0" t="s">
+        <v>1</v>
+      </c>
+      <c r="F3" s="0">
+        <f>COUNT(B1:D4)</f>
+      </c>
+    </row>
+    <row r="4" spans="1:6">
+      <c r="A4" s="0" t="s">
+        <v>5</v>
+      </c>
+      <c r="B4" s="0" t="n">
+        <v>8</v>
+      </c>
+      <c r="C4" s="0" t="n">
+        <v>0.5</v>
+      </c>
+      <c r="D4" s="0" t="s">
+        <v>6</v>
+      </c>
+      <c r="F4" s="0">
+        <f>COUNTA(A1:A4)</f>
+      </c>
+    </row>
+    <row r="5" spans="6:6">
+      <c r="F5" s="0">
+        <f>COUNTIF(D1:D4,"north")</f>
+      </c>
+    </row>
+    <row r="6" spans="1:6">
+      <c r="A6" s="1">
+        <v>45351</v>
+      </c>
+      <c r="F6" s="0">
+        <f>SUMIF(D1:D4,"north",B1:B4)</f>
+      </c>
+    </row>
+    <row r="7" spans="1:6">
+      <c r="A7" s="0" t="s">
+        <v>7</v>
+      </c>
+      <c r="F7" s="0">
+        <f>SUMIFS(B1:B4,D1:D4,"north",C1:C4,"&gt;2")</f>
+      </c>
+    </row>
+    <row r="8" spans="6:6">
+      <c r="F8" s="0">
+        <f>AVERAGEIF(D1:D4,"north",C1:C4)</f>
+      </c>
+    </row>
+    <row r="9" spans="6:6">
+      <c r="F9" s="0">
+        <f>MIN(C1:C4)</f>
+      </c>
+    </row>
+    <row r="10" spans="6:6">
+      <c r="F10" s="0">
+        <f>MAX(B1:B4)</f>
+      </c>
+    </row>
+    <row r="11" spans="6:6">
+      <c r="F11" s="0">
+        <f>IF(F1&gt;10,"high","low")</f>
+      </c>
+    </row>
+    <row r="12" spans="6:6">
+      <c r="F12" s="0">
+        <f>IFERROR(1/0,"div0")</f>
+      </c>
+    </row>
+    <row r="13" spans="6:6">
+      <c r="F13" s="0">
+        <f>AND(B1&gt;1,C1&lt;2)</f>
+      </c>
+    </row>
+    <row r="14" spans="6:6">
+      <c r="F14" s="0">
+        <f>OR(B1&gt;100,C1&gt;100)</f>
+      </c>
+    </row>
+    <row r="15" spans="6:6">
+      <c r="F15" s="0">
+        <f>NOT(B1=3)</f>
+      </c>
+    </row>
+    <row r="16" spans="6:6">
+      <c r="F16" s="0">
+        <f>VLOOKUP("plum",A1:D4,3,FALSE)</f>
+      </c>
+    </row>
+    <row r="17" spans="6:6">
+      <c r="F17" s="0">
+        <f>HLOOKUP(5,B2:C3,2,FALSE)</f>
+      </c>
+    </row>
+    <row r="18" spans="6:6">
+      <c r="F18" s="0">
+        <f>INDEX(B1:B4,MATCH("fig",A1:A4,0))</f>
+      </c>
+    </row>
+    <row r="19" spans="6:6">
+      <c r="F19" s="0">
+        <f>ROUND(F2,2)</f>
+      </c>
+    </row>
+    <row r="20" spans="6:6">
+      <c r="F20" s="0">
+        <f>ROUNDUP(C3,0)</f>
+      </c>
+    </row>
+    <row r="21" spans="6:6">
+      <c r="F21" s="0">
+        <f>ROUNDDOWN(C3,0)</f>
+      </c>
+    </row>
+    <row r="22" spans="6:6">
+      <c r="F22" s="0">
+        <f>ABS(-B1)</f>
+      </c>
+    </row>
+    <row r="23" spans="6:6">
+      <c r="F23" s="0">
+        <f>MOD(B4,3)</f>
+      </c>
+    </row>
+    <row r="24" spans="6:6">
+      <c r="F24" s="0">
+        <f>POWER(B2,2)</f>
+      </c>
+    </row>
+    <row r="25" spans="6:6">
+      <c r="F25" s="0">
+        <f>SQRT(B4*2)</f>
+      </c>
+    </row>
+    <row r="26" spans="6:6">
+      <c r="F26" s="0">
+        <f>SUMPRODUCT(B1:B4,C1:C4)</f>
+      </c>
+    </row>
+    <row r="27" spans="6:6">
+      <c r="F27" s="0">
+        <f>LEN(A1)</f>
+      </c>
+    </row>
+    <row r="28" spans="6:6">
+      <c r="F28" s="0">
+        <f>LEFT(A2,2)</f>
+      </c>
+    </row>
+    <row r="29" spans="6:6">
+      <c r="F29" s="0">
+        <f>RIGHT(A3,2)</f>
+      </c>
+    </row>
+    <row r="30" spans="6:6">
+      <c r="F30" s="0">
+        <f>MID(A1,2,3)</f>
+      </c>
+    </row>
+    <row r="31" spans="6:6">
+      <c r="F31" s="0">
+        <f>UPPER(A4)</f>
+      </c>
+    </row>
+    <row r="32" spans="6:6">
+      <c r="F32" s="0">
+        <f>LOWER("ABC")</f>
+      </c>
+    </row>
+    <row r="33" spans="6:6">
+      <c r="F33" s="0">
+        <f>TRIM(A7)</f>
+      </c>
+    </row>
+    <row r="34" spans="6:6">
+      <c r="F34" s="0">
+        <f>CONCATENATE(A1," &amp; ",A2)</f>
+      </c>
+    </row>
+    <row r="35" spans="6:6">
+      <c r="F35" s="0">
+        <f>TEXT(C3,"0.00")</f>
+      </c>
+    </row>
+    <row r="36" spans="6:6">
+      <c r="F36" s="0">
+        <f>DATE(2024,2,29)</f>
+      </c>
+    </row>
+    <row r="37" spans="6:6">
+      <c r="F37" s="0">
+        <f>YEAR(A6)</f>
+      </c>
+    </row>
+    <row r="38" spans="6:6">
+      <c r="F38" s="0">
+        <f>MONTH(A6)</f>
+      </c>
+    </row>
+    <row r="39" spans="6:6">
+      <c r="F39" s="0">
+        <f>DAY(A6)</f>
+      </c>
+    </row>
+    <row r="40" spans="6:6">
+      <c r="F40" s="0">
+        <f>A1&amp;"!"</f>
+      </c>
+    </row>
+    <row r="41" spans="6:6">
+      <c r="F41" s="0">
+        <f>TODAY()-TODAY()</f>
+      </c>
+    </row>
+    <row r="42" spans="6:6">
+      <c r="F42" s="0">
+        <f>ISNUMBER(B1)</f>
+      </c>
+    </row>
+    <row r="43" spans="6:6">
+      <c r="F43" s="0">
+        <f>COUNTBLANK(E1:E4)</f>
+      </c>
+    </row>
+    <row r="44" spans="6:6">
+      <c r="F44" s="0">
+        <f>SUM(B1:B4)/COUNT(B1:B4)</f>
+      </c>
+    </row>
+    <row r="45" spans="6:6">
+      <c r="F45" s="0">
+        <f>'Other Sheet'!A1</f>
+      </c>
+    </row>
+    <row r="46" spans="6:6">
+      <c r="F46" s="0">
+        <f>NETWORKDAYS(DATE(2024,1,1),DATE(2024,1,31))</f>
+      </c>
+    </row>
+    <row r="47" spans="6:6">
+      <c r="F47" s="0">
+        <f>PMT(0.05/12,12,-1000)</f>
+      </c>
+    </row>
+    <row r="48" spans="6:6">
+      <c r="F48" s="0">
+        <f>CHOOSE(2,"a","b","c")</f>
+      </c>
+    </row>
+    <row r="49" spans="6:6">
+      <c r="F49" s="0">
+        <f>SUBSTITUTE(A1,"p","P")</f>
+      </c>
+    </row>
+    <row r="50" spans="6:6">
+      <c r="F50" s="0">
+        <f>EXACT(A1,"apple")</f>
+      </c>
+    </row>
+  </sheetData>
+  <pageMargins bottom="0.75" footer="0.3" header="0.3" left="0.7" right="0.7" top="0.75"/>
+</worksheet>
+===== xl/worksheets/sheet2.xml
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="x14ac">
+  <dimension ref="A1:B1"/>
+  <sheetViews>
+    <sheetView rightToLeft="0" showGridLines="1" workbookViewId="0" zoomScale="100" zoomScaleNormal="100" zoomScalePageLayoutView="100"/>
+  </sheetViews>
+  <sheetFormatPr baseColWidth="10" defaultRowHeight="16"/>
+  <sheetData>
+    <row r="1" spans="1:2">
+      <c r="A1" s="0">
+        <f>SUM(Data!B1:B4)+'Other Sheet'!B1</f>
+      </c>
+      <c r="B1" s="0" t="n">
+        <v>100</v>
+      </c>
+    </row>
+  </sheetData>
+  <pageMargins bottom="0.75" footer="0.3" header="0.3" left="0.7" right="0.7" top="0.75"/>
+</worksheet>

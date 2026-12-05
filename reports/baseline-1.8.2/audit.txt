@@ -1,0 +1,4 @@
+npm warn audit 405 Method Not Allowed - POST https://registry.npmjs.org/-/npm/v1/security/audits/quick
+
+npm error audit endpoint returned an error
+npm error A complete log of this run can be found in: /home/claude/.npm/_logs/2026-12-03T19_56_51_918Z-debug-0.log
